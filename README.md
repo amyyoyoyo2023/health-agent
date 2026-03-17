@@ -116,4 +116,4 @@ Typical providers:
 
 ## License
 
-Add your preferred open-source license before publishing (MIT / Apache-2.0 recommended).
+MIT. See [LICENSE](./LICENSE).
