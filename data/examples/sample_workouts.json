@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-01-14",
+    "start_date_local": "2026-01-14T18:30:00",
+    "type": "Run",
+    "name": "Sample Easy Run",
+    "moving_time": 2400,
+    "distance": 6200,
+    "average_heartrate": 138,
+    "max_heartrate": 156
+  }
+]

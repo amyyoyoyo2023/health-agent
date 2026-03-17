@@ -1,0 +1,15 @@
+{
+  "by_date": {
+    "2026-01-15": {
+      "date": "2026-01-15",
+      "sleep_hours": 7.3,
+      "sleep_quality": 82,
+      "hrv_night": 56,
+      "hrv_7d": 55,
+      "rhr": 52,
+      "rhr_7d": 53,
+      "body_battery_morning": 78,
+      "notes": "sample"
+    }
+  }
+}

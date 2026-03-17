@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "health-agent"
+version = "0.1.0"
+description = "Local MVP for health observation and training guidance agent"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31.0"]
